@@ -43,7 +43,7 @@
             "button_label": "SHOP BUNDLE",
             "button_link_1": "",
             "button_style_secondary_1": false,
-            "product": "quit-smoking-support-bundle"
+            "product": "betterlungs-reset-duo"
           }
         }
       },
@@ -108,7 +108,7 @@
           "type": "button",
           "settings": {
             "button_label": "SHOP BUNDLE",
-            "product": "quit-smoking-support-bundle"
+            "product": "betterlungs-reset-duo"
           }
         }
       },
@@ -309,7 +309,7 @@
         "heading": "",
         "text_color": "#000000",
         "background_color": "rgba(0,0,0,0)",
-        "product": "quit-smoking-support-bundle",
+        "product": "betterlungs-reset-duo",
         "button_label": "SHOP BUNDLE",
         "color_scheme": "scheme-f3ba0f1a-eaab-4e05-beca-0b216955c33b"
       }
@@ -411,7 +411,7 @@
           "type": "button",
           "settings": {
             "button_label": "SHOP BUNDLE",
-            "product": "quit-smoking-support-bundle"
+            "product": "betterlungs-reset-duo"
           }
         }
       },
@@ -511,7 +511,7 @@
   },
   "order": [
     "shogun-helper",
-    "shogun-optimizer", 
+    "shogun-optimizer",
     "image_banner_nynm_hMfDV8",
     "image_with_text_nynm_G6DNcY",
     "trust_new_KBz8KR",
